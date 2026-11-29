@@ -62,6 +62,8 @@ The extraction process will produce the following information:
 
 **Note:** Confidence scores represent the LLM's estimated certainty, not a guarantee of extraction accuracy.
 
+TAD: https://atiqurrahman25.github.io/OmniFlow-RPA/n8n/DHL-Extraction/dhl-TAD.html
+
 ## 5. Process Flow
 
 1. Gmail Trigger monitors incoming emails.
