@@ -2,15 +2,19 @@
 # 🤖Intelligent Invoice Information Extraction<br>Using Self-Hosted n8n
 
 ## 1. Email Trigger Configuration
-<p style="background-color: red; color: white; padding: 10px;">
-The workflow uses a **Gmail Trigger** to monitor incoming emails.
+> [!NOTE]
+> 📝The workflow uses a **Gmail Trigger** to monitor incoming emails.
 
-It processes only emails that meet the predefined filtering conditions based on their subject and body content.
-</p>
-### Email Filtering Conditions
-- The email subject and body must match the defined conditions.
-- For example, emails containing **"DHL Invoice Information"** in the subject will be considered for processing.
-- Emails that do not meet the predefined conditions will be ignored.
+> It processes only emails that meet the predefined filtering conditions based on their subject and body content.
+
+### 📧 Email Filtering Conditions
+
+> [!WARNING]
+> The email subject and body must meet the predefined filtering conditions to be considered for processing.
+>
+> **Example:** Emails containing **"DHL Challan/Invoice Information"** in the subject will be selected for processing.
+>
+> Emails that do not match the predefined conditions will be automatically ignored by the workflow.
 
 ## 2. PDF Attachment Processing
 
