@@ -18,7 +18,6 @@ def translate_bengali_digits(text):
     bengali_to_english = str.maketrans('০১২৩৪৫৬৭৮৯', '0123456789')
     translated = text.translate(bengali_to_english)
     
-    # Fix common OCR blur error where 6 (৬ -> 6) is misread as 8 (৮ -> 8) in the 2nd position of the prefix
     if translated.startswith("2827-"):
         translated = "2627-" + translated[5:]
     elif translated.startswith("28"): # General fallback for blurred 26 prefixes read as 28
