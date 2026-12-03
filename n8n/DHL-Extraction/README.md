@@ -2,11 +2,11 @@
 # 🤖Intelligent Invoice Information Extraction<br>Using Self-Hosted n8n
 
 ## 1. Email Trigger Configuration
-
+<p style="background-color: red; color: white; padding: 10px;">
 The workflow uses a **Gmail Trigger** to monitor incoming emails.
 
-The trigger will only process emails that match the predefined conditions based on the email subject and body.
-
+It processes only emails that meet the predefined filtering conditions based on their subject and body content.
+</p>
 ### Email Filtering Conditions
 - The email subject and body must match the defined conditions.
 - For example, emails containing **"DHL Invoice Information"** in the subject will be considered for processing.
