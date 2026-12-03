@@ -1,5 +1,5 @@
 
-# 🤖Intelligent Invoice Information Extraction Using Self-Hosted n8n
+# 🤖Intelligent Invoice Information Extraction<br>Using Self-Hosted n8n
 
 ## 1. Email Trigger Configuration
 
