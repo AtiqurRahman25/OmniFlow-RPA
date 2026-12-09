@@ -1,0 +1,6 @@
+{
+  "Name": "ACME_System1_Login_Library",
+  "ProjectType": "Library",
+  "Description": "ACME_System1_Login_Library",
+  "MainFile": "NewActivity.xaml"
+}
