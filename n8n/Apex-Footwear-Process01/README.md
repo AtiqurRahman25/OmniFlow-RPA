@@ -1,12 +1,10 @@
 # Email Trigger Configuration
 
 ## Process 1: Responsible Person
-**Responsible Person:** Mr. Nafiz Imtiaz
-
-**LinkedIn:** [Mr. Nafiz Imtiaz](https://www.linkedin.com/in/nafiz-imtiaz-mba-aust/)
+**Responsible Persons:** Mr. Nafiz Imtiaz & Mr. Salauddin Kader Shorav
 
 ## Current Status
-Currently, the workflow uses a **Gmail Trigger** to monitor incoming emails.
+The workflow uses a **Gmail** Trigger to monitor incoming emails, which can alternatively be replaced with a **Microsoft Outlook** Trigger for integration with Outlook.
 
 ## Planned Configuration
 The Gmail Trigger will be replaced with an **Outlook Trigger** because Apex requires Outlook integration instead of Gmail.
