@@ -4,7 +4,7 @@
 ## 1. Email Trigger Configuration
 
 > [!NOTE]
-> The workflow uses a **Gmail Trigger** to monitor incoming emails.
+> The workflow uses a **Gmail** Trigger to monitor incoming emails, which can alternatively be replaced with a **Microsoft Outlook** Trigger for integration with Outlook.
 
 The Gmail Trigger processes only emails that meet the predefined filtering conditions based on their subject and body content.
 
