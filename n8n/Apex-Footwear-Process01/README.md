@@ -1,15 +1,32 @@
 # Email Trigger Configuration
 
-## Process 1: Responsible Person
-**Responsible Persons:** Mr. Nafiz Imtiaz & Mr. Salauddin Kader Shorav
+## Process 1: Responsible Personnel
 
-## Current Status
-The workflow uses a **Gmail** Trigger to monitor incoming emails, which can alternatively be replaced with a **Microsoft Outlook** Trigger for integration with Outlook.
+**Assigned Personnel:**
+- Mr. Nafiz Imtiaz
+- Mr. Salauddin Kader Shourav
+
+## Current Configuration
+
+The workflow currently uses a **Gmail Trigger** to monitor and detect incoming emails. This trigger can be replaced with a **Microsoft Outlook Trigger** to enable email monitoring through Microsoft Outlook.
 
 ## Planned Configuration
-The Gmail Trigger will be replaced with an **Outlook Trigger** because Apex requires Outlook integration instead of Gmail.
 
-The Outlook integration is currently pending the required credentials. Once the credentials are received, the Outlook Trigger will be configured accordingly.
+The existing Gmail Trigger will be replaced with a **Microsoft Outlook Trigger** to align the workflow with **Apex's email integration requirements**, as Microsoft Outlook is the designated email platform.
+
+### Required Outlook Email Configuration
+
+The following credentials and configuration details are required to establish the Outlook email integration:
+
+| Parameter | Description |
+|---|---|
+| **Email Address** | Outlook email account address |
+| **Email Password** | Email account password or app-specific password, if applicable |
+| **Port Number** | SMTP port number |
+| **Connection Type** | SSL/TLS or STARTTLS |
+| **Host** | Outlook SMTP server hostname |
+
+> **Security Note:** Email credentials and configuration details must be stored securely using environment variables or a credential management system. Do not commit sensitive information to the GitHub repository.
 
 ## Email Filtering Logic
 Incoming emails will be filtered based on the sender's email domain. Only emails originating from the following four bank domains will be processed:
